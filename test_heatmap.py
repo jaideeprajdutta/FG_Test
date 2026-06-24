@@ -5,7 +5,6 @@ from dotenv import load_dotenv
 load_dotenv()
 
 API_KEY = os.getenv("API_KEY")
-print("API Key Loaded:", API_KEY)
 
 url = "https://api.fortyguard.com/v1/heatmap"
 
