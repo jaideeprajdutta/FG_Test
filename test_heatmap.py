@@ -5,6 +5,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 API_KEY = os.getenv("API_KEY")
+print("API Key Loaded:", API_KEY)
 
 url = "https://api.fortyguard.com/v1/heatmap"
 
@@ -32,9 +33,9 @@ payload = {
         }]
     },
     "date_time": {
-        "start_date": "2024-07-15",
+        "start_date": "2025-07-15",
         "start_time": "14:00",
-        "filter_type": 1
+        "filter_type": 999
     },
     "granularity": 100
 }
