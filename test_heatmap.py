@@ -51,10 +51,8 @@ def get_heatmap_data():
         # 3. Add a timeout for safety
         response = requests.post(url, headers=headers, json=payload, timeout=30)
         
-        # 4. Raise an exception for HTTP errors (4xx or 5xx)
         response.raise_for_status()
         
-        # 5. Return parsed JSON
         return response.json()
         
     except requests.exceptions.HTTPError as http_err:
@@ -68,4 +66,3 @@ if __name__ == "__main__":
     data = get_heatmap_data()
     if data:
         print("Success! Data retrieved.")
-        # Process your data here
