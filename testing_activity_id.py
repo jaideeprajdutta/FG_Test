@@ -6,7 +6,7 @@ load_dotenv()
 
 API_KEY = os.getenv("API_KEY")
 
-activity_id = "21e0986e-0545-4e81-9286-2674d1558011"
+activity_id = "68d80995-6be6-45a4-abc8-c9fea3b8dd20"
 
 response = requests.get(
     f"https://api.fortyguard.com/v1/status/{activity_id}",

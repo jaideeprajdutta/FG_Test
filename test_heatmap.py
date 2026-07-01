@@ -35,9 +35,9 @@ payload = {
     "date_time": {
         "start_date": "2025-07-15",
         "start_time": "14:00",
-        "filter_type": 999
+        "filter_type": 1
     },
-    "granularity": 100
+    "granularity": 80
 }
 
 response = requests.post(
